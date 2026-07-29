@@ -1,0 +1,27 @@
+RAG Project Overview
+
+This is a sample document included so the RAG pipeline can be run and tested
+immediately after installation, without requiring you to supply your own
+files first.
+
+Retrieval-Augmented Generation (RAG) combines a retrieval system with a
+language model. Instead of relying purely on what the language model
+memorized during training, RAG first retrieves relevant chunks of text from
+a knowledge base, then asks the language model to answer using only that
+retrieved context.
+
+The pipeline implemented in this project follows these stages:
+1. Documents - load raw files from disk or user upload.
+2. Preprocessing - clean and normalize the text.
+3. Chunking - split long documents into overlapping chunks.
+4. Vector Representation - convert each chunk into a numerical embedding.
+5. Vector Store - persist chunks and embeddings in a ChromaDB collection.
+6. Context Retrieval - find the most relevant chunks for a given question.
+7. Prompting - combine the question and retrieved context into a prompt,
+   then call an LLM (via OpenRouter) to generate a grounded answer with
+   source citations.
+8. Streamlit UI - a simple web interface for uploading documents and asking
+   questions interactively.
+
+Replace this file with your own course materials, notes, or reference
+documents, then rebuild the vector store from the Streamlit sidebar.

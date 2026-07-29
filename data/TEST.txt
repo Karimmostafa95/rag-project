@@ -1,0 +1,7 @@
+My name is Karim.
+
+I am studying Artificial Intelligence.
+
+My favorite programming language is Python.
+
+I live in Egypt.

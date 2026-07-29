@@ -1,0 +1,28 @@
+# Environment variables / secrets - NEVER commit real API keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+build/
+dist/
+
+# Vector store (regenerated locally, no need to version it)
+chroma_store/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
